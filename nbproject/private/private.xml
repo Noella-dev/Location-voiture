@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/src/java/com/projet/app/servlet/AjouterChauffeurServlet.java</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/src/java/com/projet/app/servlet/VoitureServlet.java</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/web/index.jsp</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/src/java/com/projet/app/dao/ReservationDAO.java</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/web/WEB-INF/admin/inscrit_admin.jsp</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/web/adminPage.jsp</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/src/java/com/projet/app/servlet/AjouterVoitureServlet.java</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/src/java/com/projet/app/servlet/ValiderReserve.java</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/src/java/com/projet/app/servlet/ReservationServlet.java</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/web/WEB-INF/admin/voitures.jsp</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/src/java/com/projet/app/model/Reservation.java</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/src/java/com/projet/app/beans/Bdd.java</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/web/WEB-INF/passager/confirmation.jsp</file>
+            <file>file:/D:/Manou/M1/RR-linux/Projet/ProjetReserve/src/java/com/projet/app/dao/VoitureTrajetDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
